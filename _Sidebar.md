@@ -1,8 +1,7 @@
 # Table of Contents
-* **[[Home]]**
- * [[Combat System]]  
+* [[Combat System]]  
     * [[Skill]]  
     * [[Event]]
     * [[Stats]]
-  * [[Tactics]]
-  * [[Weather and Terrain]]
+* [[Tactics]]
+* [[Weather and Terrain]]

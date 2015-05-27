@@ -7,4 +7,4 @@ After Bob's fire arrow skill executes, a "Fire arrow" event is created and will 
 
 ######Example 2:
 After firing a high accuracy homing bolt towards Alice, Mage Bob then proceeds to load the skill Stab. If Alice choose to block the bolt, she will be hit by Bob's stab, and if she chooses to dodge the stab, the homing bolt will still hit her.  
-However, Alice can still use an intercept skill to creates missiles (events) that intercept the bolt, then proceed to sidestep Bob's stab.
+However, Alice can still use an intercept skill to creates missile (events) that intercept the bolt, then proceed to sidestep Bob's stab. There are a limitless ways to utilize skills.

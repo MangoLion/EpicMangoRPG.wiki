@@ -1,3 +1,4 @@
+# Header 1
 This game was inspired from Iyouboushi's mIRC BattleArena bot - https://github.com/Iyouboushi/mIRC-BattleArena
 
 Overview:<br />

@@ -2,8 +2,8 @@ While most skill's execution is instant, blade slicing through flesh, biting tee
 
 While events don't usually deal much damage, skills that create events typically have very fast cool down, allowing the user to attack the target again, overwhelming it.
 
-#######Example 1:
+######Example 1:
 After Bob's fire arrow skill executes, a "Fire arrow" event is created and will execute (or arrive) at Alice in 0.5 seconds, Bob then proceeds to load the skill slash towards Alice, Alice now has to face both Bob's arrow, which will arrive in 0.4 seconds and his slash in 0.8 seconds.
 
-#######Example 2:
+######Example 2:
 After firing a high accuracy homing bolt towards Alice, Mage Bob then proceeds to load the skill Stab. If Alice choose to block the bolt, she will be hit by Bob's stab, and if she chooses to dodge the stab, the homing bolt will still hit her.
